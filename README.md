@@ -27,12 +27,12 @@
 
 ---
 
-##  Projects
+## Projects
 
-| Project | What it does | Tech |
-|:--|:--|:--|
-| **Citadel Workspace** | Local RAG pipeline using Ollama and ChromaDB that delivers knowledge-grounded responses in an air-gapped AI workbench, with a FastAPI backend and a React/Vite interface for document ingestion and real-time querying. | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-EC4899?style=flat-square&logo=ollama&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF8A00?style=flat-square) |
-| **MediQueue** | Real-time clinic queue management platform with live patient tracking and staff dashboards. A Scikit-learn Random Forest model predicts patient wait times dynamically. | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-| **Multi-Company Support Agent** | Multi-tenant support triage agent that uses cosine similarity retrieval over 700+ documents to infer company context, classify product areas, flag human escalations, and generate grounded replies. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-EC4899?style=flat-square&logo=huggingface&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-FF8A00?style=flat-square) |
+| Project | What it does |
+|:--|:--|
+| **Citadel Workspace** | Local RAG pipeline using Ollama and ChromaDB that delivers knowledge-grounded responses in an air-gapped AI workbench, with a FastAPI backend and a React/Vite interface for document ingestion and real-time querying. |
+| **MediQueue** | Real-time clinic queue management platform with live patient tracking and staff dashboards. A Scikit-learn Random Forest model predicts patient wait times dynamically. |
+| **Multi-Company Support Agent** | Multi-tenant support triage agent that uses cosine similarity retrieval over 700+ documents to infer company context, classify product areas, flag human escalations, and generate grounded replies. |
 
 ---
