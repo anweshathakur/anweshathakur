@@ -4,6 +4,7 @@
 
 <a href="https://leetcode.com/u/anwheecodes18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" height="20" alt="LeetCode" /></a>
 <a href="https://portfolio-web-3ljy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-EC4899?style=flat&logo=vercel&logoColor=white" height="20" alt="Portfolio" /></a>
+AI · Full-Stack · Intelligent Systems
 
 <br/>
 <img src="./line-star.svg" width="600" alt="" />
