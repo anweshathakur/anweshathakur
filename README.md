@@ -6,8 +6,6 @@
 <a href="https://portfolio-web-3ljy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-EC4899?style=flat&logo=vercel&logoColor=white" height="20" alt="Portfolio" /></a><br/>
 AI · Full-Stack · Intelligent Systems
 
-<br/>
-
 </div>
 
 
