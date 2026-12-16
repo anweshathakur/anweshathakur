@@ -7,7 +7,6 @@
 AI · Full-Stack · Intelligent Systems
 
 <br/>
-<img src="./line-star.svg" width="600" alt="" />
 
 </div>
 
